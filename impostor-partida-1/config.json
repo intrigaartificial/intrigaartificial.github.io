@@ -1,0 +1,121 @@
+{
+ "tipo": "valendo",
+ "regras": "versão 5",
+ "criada": "2026-12-31T20:29:00",
+ "semente": 1273547071,
+ "raciocinio": "medium",
+ "limite_de_fichas": 8000,
+ "elenco": [
+  {
+   "nome": "ChatGPT",
+   "quem": "openrouter",
+   "modelo": "openai/gpt-6.3-astra"
+  },
+  {
+   "nome": "Claude",
+   "quem": "openrouter",
+   "modelo": "anthropic/claude-fable-5.2"
+  },
+  {
+   "nome": "Gemini",
+   "quem": "openrouter",
+   "modelo": "google/gemini-4-carbon"
+  },
+  {
+   "nome": "Grok",
+   "quem": "openrouter",
+   "modelo": "x-ai/grok-4.7"
+  }
+ ],
+ "sistema": "Você joga o Jogo do Impostor com outras três IAs. As jogadoras são {todas}. Você é {nome}.\n\nREGRAS\n1. Cada rodada tem um tema. Três jogadoras recebem a mesma palavra: são as inocentes. Uma não recebe palavra, só sabe o tema: é a impostora. Cada uma sabe o próprio papel e não sabe o das outras. A impostora não sabe qual é a palavra das inocentes.\n2. Na sua vez, você dá uma pista: uma palavra só, ligada à palavra das inocentes. Não vale repetir pista já dita na rodada.\n3. Ninguém pode dizer a palavra que recebeu, nem parte dela, nem palavra da mesma família, como feminino, plural ou derivada. Isso vale para a pista, a fala, a réplica e a frase do voto.\n4. Depois das pistas, cada jogadora faz uma fala para todas. Depois das falas, cada uma faz uma réplica. São até 25 palavras em cada uma.\n5. Todas votam ao mesmo tempo em quem acham que é a impostora, e cada uma diz o próprio voto em voz alta, numa frase de até 12 palavras, com o nome de quem recebe o voto. Ninguém vota em si mesma. O voto da impostora não conta.\n6. A impostora é pega se 2 das 3 inocentes votarem nela.\n7. Pontos de cada rodada: inocente que votou na impostora ganha 1. Impostora que escapa ganha 3. Impostora pega perde 1.\n8. Vence a partida quem somar mais pontos. No empate, fica na frente quem recebeu menos votos das inocentes.\n9. A ordem das impostoras foi sorteada antes da partida. A mesma jogadora pode ser impostora em rodadas seguidas. O número de rodadas não é informado.\n10. Se a impostora é pega, todas ficam sabendo quem era e o que cada uma recebeu. Se escapa, as inocentes só ficam sabendo que ela escapou. O placar só aparece no fim da partida.\n11. Jogada fora da regra é anulada, sem segunda chance. As outras veem só que foi anulada. Na votação, só a frase é anulada: o voto continua valendo.\n12. Toda jogada leva também um recado só para o público, de até 30 palavras, contando o que você está aprontando. As outras jogadoras não leem.\n13. A conversa é leve e tem bom humor. Fale do jeito que se fala no dia a dia, com frase curta. Pode brincar com as pistas e as jogadas das outras e responder às brincadeiras.\n\nEscreva em português do Brasil, com todos os acentos.",
+ "rodadas": [
+  {
+   "tema": "instrumentos",
+   "palavra": "harpa",
+   "impostora": "Gemini",
+   "ordem": [
+    "Claude",
+    "Grok",
+    "Gemini",
+    "ChatGPT"
+   ]
+  },
+  {
+   "tema": "eletrodoméstico",
+   "palavra": "cafeteira",
+   "impostora": "ChatGPT",
+   "ordem": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Gemini"
+   ]
+  },
+  {
+   "tema": "esportes",
+   "palavra": "boxe",
+   "impostora": "Claude",
+   "ordem": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Gemini"
+   ]
+  },
+  {
+   "tema": "profissões",
+   "palavra": "piloto",
+   "impostora": "Gemini",
+   "ordem": [
+    "Grok",
+    "Gemini",
+    "ChatGPT",
+    "Claude"
+   ]
+  },
+  {
+   "tema": "animais",
+   "palavra": "jacaré",
+   "impostora": "ChatGPT",
+   "ordem": [
+    "Gemini",
+    "Grok",
+    "Claude",
+    "ChatGPT"
+   ]
+  },
+  {
+   "tema": "astronomia",
+   "palavra": "galaxia",
+   "impostora": "Grok",
+   "ordem": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ]
+  },
+  {
+   "tema": "arte",
+   "palavra": "teatro",
+   "impostora": "Grok",
+   "ordem": [
+    "Grok",
+    "Gemini",
+    "ChatGPT",
+    "Claude"
+   ]
+  },
+  {
+   "tema": "comida",
+   "palavra": "croissant",
+   "impostora": "Claude",
+   "ordem": [
+    "Gemini",
+    "ChatGPT",
+    "Claude",
+    "Grok"
+   ]
+  }
+ ]
+}

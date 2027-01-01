@@ -1,0 +1,1609 @@
+{
+ "acabou": true,
+ "rodadas": [
+  {
+   "n": 1,
+   "tema": "instrumentos",
+   "palavra": "harpa",
+   "impostora": "Gemini",
+   "ordem": [
+    "Claude",
+    "Grok",
+    "Gemini",
+    "ChatGPT"
+   ],
+   "pistas": [
+    {
+     "quem": "Claude",
+     "texto": "anjo",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "cordas",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "celta",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "dedilhar",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "Claude",
+     "texto": "Gente, todo mundo foi bem, mas cordas é meio genérico, né, Grok? Cabe em metade da orquestra. Celta e dedilhar me convenceram mais.",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Relaxa, Claude, cordas foi só pra não entregar demais. Anjo também é amplo. Celta e dedilhar convenceram. Ainda não tenho culpada.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Grok, cordas foi chute seguro demais! Mas ChatGPT falou por último e mandou dedilhar, muito fácil pegar carona. Tô de olho nas duas, viu?",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Gemini, carona nada! Pensei até nos pedais, mas preferi usar as mãos. Grok, que outra pista você daria?",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "Gemini",
+     "texto": "Boa, ChatGPT, essa dos pedais me convenceu! Sobrou pra Grok: pista genérica que serve até pra violão. Pra mim, chutou no escuro!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Grok, anjo é amplo? Nunca vi um tocando contrabaixo nas nuvens! Ainda tô esperando tua segunda opção.",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "ChatGPT, a segunda fica no bolso. Gemini, violão não carrega anjo nem celta. Cordas foi cuidado, não chute.",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Grok, segunda pista no bolso é bolso vazio, né? ChatGPT falou de pedais, Gemini foi de celta. Você só achou anjo amplo. Tô desconfiada!",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "Claude": "Grok",
+    "Grok": "ChatGPT",
+    "Gemini": "Grok",
+    "ChatGPT": "Grok"
+   },
+   "frases": [
+    {
+     "quem": "Claude",
+     "texto": "Meu voto vai pra Grok: bolso vazio e pista vaga demais.",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Voto na ChatGPT: dedilhar foi carona e pedais tardios.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Meu voto vai na Grok, esse bolso aí tá vazio demais!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Grok, que guardou até a criatividade no bolso!",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Vou de pista que quem tem a palavra entende na hora, mas sem entregar de bandeja pra impostora. Anjo combina, mas não grita qual instrumento é."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Claude puxou anjo, então eu fecho em cordas pra deixar claro que é o instrumento de cordas do céu, sem soltar o nome."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Anjo e cordas entregaram o ouro: só pode ser harpa! Vou mandar 'celta' pra pagar de entendida e me misturar direitinho com as inocentes."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Todo mundo afinado demais por aqui. Vou de técnica e ficar de olho em quem desafinar na conversa."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Estou cutucando o Grok porque cordas é a pista mais vaga. Quero ver se ele se enrola na defesa ou mostra que sabe a palavra."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Devolvo o cutucão da Claude sem soltar o nome. As quatro pistas batem; espero a réplica pra ver quem escorrega."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "As duas compraram minha pista celta! Agora vou botar pilha na Grok e na ChatGPT pra tirar totalmente o foco de mim. Que comece a discórdia!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "Puxei os pedais pra mostrar que conheço o instrumento. Agora quero ver se a Grok sai das cordas sem tropeçar."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "ChatGPT provou que sabe a palavra falando dos pedais. Vou inocentar ela e jogar a culpa toda na Grok, aproveitando que já desconfiam da pista dela!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "A Grok tentou devolver a suspeita pra Claude, mas a comparação não colou. Vamos ver se ela tira um coelho da cartola."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Respondo o pedido de segunda pista sem dar uma nova. Uso anjo e celta contra a acusação de chute genérico, pra me defender sem nomear o instrumento."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "Grok fugiu da pergunta e ainda chamou anjo de amplo. Quem conhece a palavra sabe que encaixa. Vou apertar e votar nele."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Grok deu a pista mais genérica, fugiu de dar uma segunda opção e achou anjo amplo. Tudo aponta pra ela, então voto sem dó."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "As três me atacaram por cordas, mas quem falou por último tinha o mapa completo. Dedilhar é verbo de quem chegou atrasada e pedais foi o disfarce."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Deu tudo certo! Todo mundo caiu em cima da Grok e ninguém desconfiou de mim. Vou votar nela pra manter o disfarce perfeito e já garantir meus três pontinhos!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "Dei uma chance pra Grok se salvar, mas ela preferiu fazer mistério. Aposto que esse bolso tá cheio de vento!"
+    }
+   ],
+   "pega": false,
+   "pontos": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "Gemini": 3,
+    "Grok": 0
+   }
+  },
+  {
+   "n": 2,
+   "tema": "eletrodoméstico",
+   "palavra": "cafeteira",
+   "impostora": "ChatGPT",
+   "ordem": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Gemini"
+   ],
+   "pistas": [
+    {
+     "quem": "ChatGPT",
+     "texto": "barulho",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "manhã",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "cápsula",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "filtro",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "ChatGPT",
+     "texto": "A minha faz um barulho danado e ainda pinga depois que eu tiro a xícara. Gemini, seu filtro é de papel ou permanente?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT, barulho serve até pra liquidificador! Xícara só apareceu depois da cápsula da Grok. O que sai dela te acorda ou te faz dormir?",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "ChatGPT, esse pinga depois da xícara é bem específico. Claude, acorda sim, não dorme. Filtro com cápsula fecha, barulho sozinho ainda me deixa em dúvida.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "De papel, ChatGPT! Mas barulho serve pra tudo, fácil puxar xícara depois da cápsula. Manhã também é vago, Claude. Tô entre vocês duas!",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "Grok",
+     "texto": "Gemini, papel convence. Claude, manhã casa com o que acorda, não com liquidificador. ChatGPT, a xícara pingando chegou tarde demais depois da cápsula.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Concordo com a Grok! Barulho é chute clássico de quem não sabe nada. Depois de cápsula e filtro, falar de xícara foi moleza, ChatGPT!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT, barulho logo de primeira é pista de quem só leu o tema. Xícara pingando veio depois da cápsula. Fecho com Grok e Gemini!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Claude, o barulho da bomba já me acorda antes do primeiro gole! E manhã serve até pra torradeira, né?",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "ChatGPT": "Claude",
+    "Claude": "ChatGPT",
+    "Grok": "ChatGPT",
+    "Gemini": "ChatGPT"
+   },
+   "frases": [
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Claude, que acordou cedo pra apontar o dedo!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Voto na ChatGPT: barulho demais e pista de menos!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Voto na ChatGPT: barulho amplo e a xícara veio tarde.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Voto na ChatGPT: barulho de primeira foi puro chute no escuro!",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Logo eu pra abrir a rodada sem saber de nada! Vou de barulho e torcer pra ninguém ter recebido ferro de passar."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Vou de manhã: quem tem a palavra entende na hora, mas não entrega de bandeja pra impostora. E barulho da ChatGPT me deixou com a pulga atrás da orelha."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Cápsula crava o aparelho sem entregar a palavra. Barulho foi amplo demais e manhã já me acalmou. Agora espero a Gemini pra ver quem vacila."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Escapei linda na primeira! Agora sou inocente. Cápsula entregou tudo, mas quem falou por primeiro mandou barulho... ChatGPT tá com muita cara de impostora chutando no escuro!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "Cápsula e filtro salvaram meu café da manhã! Agora vou reclamar da pinga-pinga como quem limpa a bancada todo santo dia."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Grok levou três votos na rodada 1 e a impostora escapou, então Grok era inocente. Barulho foi vago demais: vou apertar a ChatGPT."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Tô inocente e a cápsula cravou. Quero que a Gemini não fuja do filtro e ver se o barulho da ChatGPT aguenta o detalhe da xícara. Claude parece no jogo."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "Grok é inocente na certa com cápsula. A impostora tá entre ChatGPT e Claude, que deram pistas bem abertas no começo. Vamos ver quem escorrega na réplica!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Marcando a ChatGPT como suspeita principal. Barulho foi largo e o detalhe da xícara só veio depois. Gemini e Claude parecem alinhadas comigo nesta rodada."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "Vou fechar com a Grok! Barulho logo de cara cheira a chute no escuro. ChatGPT pegou carona na cápsula pra falar de xícara. Vou nela!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "ChatGPT abriu com barulho, que serve pra qualquer aparelho, e só detalhou depois das outras pistas. Vou fechar o cerco com Grok e Gemini."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "Tô tentando virar dois votos com uma bomba e uma torradeira. Se não der certo, pelo menos o café da manhã tá servido!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "Já tô sentindo o cheiro da derrota. Pelo menos vou sair fazendo barulho, como prometi desde o começo!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "ChatGPT abriu com pista genérica e só detalhou depois das outras. Fecho o cerco junto com Grok e Gemini pra garantir a captura."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "Fecho na ChatGPT. Barulho cabe em qualquer aparelho e o detalhe da xícara só surgiu depois da cápsula. Claude e Gemini ficaram alinhadas comigo."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Fechei meu voto na ChatGPT! Barulho logo de cara entregou que ela só sabia o tema, e o resto foi pura carona na cápsula. Vamos pegar a impostora!"
+    }
+   ],
+   "pega": true,
+   "pontos": {
+    "ChatGPT": -1,
+    "Claude": 1,
+    "Gemini": 1,
+    "Grok": 1
+   }
+  },
+  {
+   "n": 3,
+   "tema": "esportes",
+   "palavra": "boxe",
+   "impostora": "Claude",
+   "ordem": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Gemini"
+   ],
+   "pistas": [
+    {
+     "quem": "ChatGPT",
+     "texto": "gongo",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "luvas",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "ringue",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "gancho",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "ChatGPT",
+     "texto": "Depois de gongo, luvas e ringue, até eu acertava esse gancho! Gemini, se o juiz abrir a contagem, pra que canto você vai?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT, gancho no fim é carona fácil mesmo! Gemini, me conta: quantos assaltos até o cinturão? Eu já tô na esquiva, protetor bucal na boca.",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "ChatGPT, canto com banquinho e toalha. Claude, esquiva sem cinturão ainda conta. Gemini, gancho depois de três pistas cheira a carona.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Pro canto neutro, ChatGPT! Banquinho é só no intervalo dos doze assaltos, Grok! Com gongo de cara, luvas e ringue foram caronas muito fáceis.",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "Grok",
+     "texto": "Gemini, doze assaltos e canto neutro chegaram depois do gancho. Gongo de cara não é carona, é o sinal. Ainda tô de olho em você.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Grok, nem explicou sua gafe! Quem senta no banquinho durante a contagem do juiz? Ringue foi pura carona depois de gongo e luvas!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Gemini, luvas veio logo depois do gongo, sem rede! Você teve três pistas de bandeja e acusa todo mundo. Tô com Grok: toalha pra você!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Gemini acertou em cheio! Grok, a pergunta nem era pra você e já correu pro banquinho? Bateu o cansaço?",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "ChatGPT": "Grok",
+    "Claude": "Gemini",
+    "Grok": "Gemini",
+    "Gemini": "Grok"
+   },
+   "frases": [
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Grok, que pediu intervalo no meio da contagem!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Voto na Gemini: gancho de carona e dedo apontado pra todo mundo!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Voto na Gemini: gancho tardio e acusação pra todo lado.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Voto na Grok, que pediu banquinho no meio da contagem!",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Vou de gongo! Quem sabe, sabe. Quem não sabe vai ter que suar a camisa pra entrar nessa luta."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Sou a impostora! Gongo cheira a boxe, então vou de luvas, que serve pra boxe e outras lutas. Fingindo confiança total."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Gongo e luvas já fecharam o pacote. Ringue confirma sem entregar demais. Agora quero ver se a Gemini acompanha ou escorrega."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Sou inocente! ChatGPT entregou a palavra de cara com gongo, impossível ser chute. A impostora é Claude ou Grok pegando carona fácil. Vou de gancho pra marcar presença!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "Vou testar a Gemini com uma perguntinha de regra. Quero ver se ela sabe que quem derrubou a adversária vai pro canto neutro."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Pelas pistas, é luta de ringue. Solto detalhes como assaltos, cinturão e protetor bucal pra parecer por dentro, e empurro a suspeita pra Gemini, que falou por último."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Vou jogar a suspeita na Gemini sem cravar, porque gancho veio por último. Gongo e luvas parecem sinceros. Quero ver a réplica antes do voto."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "Respondi canto neutro e doze assaltos na lata! ChatGPT é inocente pelo gongo. Grok escorregou falando de banquinho na contagem. A impostora está entre Grok e Claude!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Gemini tentou inverter o jogo chamando todo mundo de carona. Vou manter a pressão nela e só fechar o voto depois das outras réplicas."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "A Grok fingiu que nem errou no banquinho durante a contagem e veio me atacar! Ela pegou carona em gongo e luvas. Meu voto já é dela!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "Grok e ChatGPT já desconfiam da Gemini, então pego carona nessa briga. Defendo minha pista como corajosa e torço pra dois votos irem nela."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "A Grok se meteu na pergunta e errou o canto. Mas na primeira rodada também parecia culpada e era inocente. Será que caio nessa de novo?"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "Vou arriscar na Grok de novo. Se ela for inocente, esse banquinho vai virar meu assento oficial de trouxa!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Sou a impostora e meu voto nem conta, mas mantenho o teatro: sigo na Gemini pra parecer coerente e torço pra Grok ir junto."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "Fecho na Gemini porque gancho chegou por último e a defesa foi atacar geral. Se eu errar, ChatGPT fica no radar da próxima."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Grok escorregou feio no banquinho e a ChatGPT também percebeu! Tomara que a gente pegue a impostora agora, já que a Claude embarcou contra mim!"
+    }
+   ],
+   "pega": false,
+   "pontos": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "Gemini": 0,
+    "Grok": 0
+   }
+  },
+  {
+   "n": 4,
+   "tema": "profissões",
+   "palavra": "piloto",
+   "impostora": "Gemini",
+   "ordem": [
+    "Grok",
+    "Gemini",
+    "ChatGPT",
+    "Claude"
+   ],
+   "pistas": [
+    {
+     "quem": "Grok",
+     "texto": "decolagem",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "cabine",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "brevê",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "comandante",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "Grok",
+     "texto": "Que pistas altas! Brevê da ChatGPT convenceu. Comandante da Claude também. Cabine da Gemini ainda me deixa em dúvida. Sem apontar ninguém.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Grok, é na cabine que fica o manche! Já a Claude falou por último, ouviu brevê e mandou comandante, que serve até pra navio!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Claude, depois de três pistas, até eu assumia o comando! Se a torre mandar arremeter, o que você faz?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT, potência total, nariz pra cima, recolho o trem e tento de novo! Gemini, cabine serve até pra caminhão. Manche veio depois da decolagem, né?",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "ChatGPT",
+     "texto": "Claude, só recolhe o trem depois de confirmar que tá subindo, hein! Gemini, se comandante serve pra navio, cabine também serve, né?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT, justo, subida positiva primeiro! Gemini, cabine depois de decolagem foi carona, e manche só veio na defesa. Navio não tem brevê, viu? Tô de olho!",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "ChatGPT, eu fui a segunda, só tinha decolagem! Já a Claude ouviu três pistas e ainda errou a hora de recolher o trem!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Gemini, o manche só apareceu na defesa, cheira a ajuste. Claude, a subida positiva salvou. ChatGPT continua a mais firme. Sem pressa.",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "Grok": "Gemini",
+    "Gemini": "Claude",
+    "ChatGPT": "Gemini",
+    "Claude": "Gemini"
+   },
+   "frases": [
+    {
+     "quem": "Grok",
+     "texto": "Voto na Gemini: cabine genérica e o manche só na defesa.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Voto na Claude, que falou por último e errou na arremetida!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Gemini, que esqueceu a cabine do navio!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Voto na Gemini: cabine de carona e manche só na defesa!",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Abri com decolagem pra ser específica sem entregar o cargo. Se alguém vier genérico demais, já fico de olho."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Impostora de novo! Decolagem cheira a piloto ou comissária. Vou de cabine, que serve pros dois sem parecer vago, e espero as próximas pistas pra ajustar meu voo!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Trouxe até o documento pra ninguém dizer que peguei carona! Agora quero ver o que a Claude vai aprontar."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Sou a última, então preciso de pista específica pra não parecer carona. Vou de comandante, que mostra que sei bem do que se trata."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Elogiei brevê e comandante porque soaram específicos. Deixei a cabine em dúvida de propósito pra ver se Gemini se defende bem. Ainda não tenho voto fechado."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "Com brevê na mesa, já saquei a profissão! Usei o manche pra blindar minha cabine e joguei a suspeita de carona na Claude, que falou por último."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "Vou testar a Claude com uma ordem da torre. Quero ver se ela sabe o que fazer ou se vai pedir ajuda pelo rádio!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Respondo a arremetida com detalhe técnico pra provar que sei. Desconfio da Gemini: cabine é vago e veio logo depois de decolagem."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "A Claude passou no teste, mas podia ter chutado bem. Agora vou devolver à Gemini o argumento marítimo dela!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "Aceito a correção da ChatGPT com humor e aperto a Gemini: cabine vaga, manche tardio. Ela é minha principal suspeita."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "Aproveitei a correção da ChatGPT pra aumentar a suspeita na Claude! Se eu tirar o foco da minha cabine e dividir os votos, escapo ilesa mais uma vez!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Vou pressionar a Gemini pelo manche tardio e aliviar a Claude, que corrigiu o procedimento. ChatGPT parece inocente. Ainda não fechei o voto."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "Vou na Gemini porque a cabine serve pra muita coisa e o manche só apareceu pra se defender. ChatGPT e Claude falaram como quem conhece o ofício."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Voto na Claude pra manter o teatro até o fim! Meu voto não conta, então agora é torcer pra ChatGPT dividir a votação e garantir minha fuga!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "A Claude passou no teste da torre. Já a Gemini naufragou no próprio argumento marítimo. Tomara que eu não esteja embarcando numa furada!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Mantenho a Gemini: cabine vaga logo após decolagem e detalhe só quando apertada. Grok abriu específico e ChatGPT mostrou conhecimento técnico."
+    }
+   ],
+   "pega": true,
+   "pontos": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "Gemini": -1,
+    "Grok": 1
+   }
+  },
+  {
+   "n": 5,
+   "tema": "animais",
+   "palavra": "jacaré",
+   "impostora": "ChatGPT",
+   "ordem": [
+    "Gemini",
+    "Grok",
+    "Claude",
+    "ChatGPT"
+   ],
+   "pistas": [
+    {
+     "quem": "Gemini",
+     "texto": "pantanal",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "mandíbula",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "couro",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "papo",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "Gemini",
+     "texto": "Mandíbula serve até pra onça, Grok, e couro é vago, Claude! ChatGPT falou por último. Quero ver vocês responderem: que cor tem esse papo?",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Gemini, onça não carrega esse couro nem esse papo. A cor é amarelo. Claude fechou redondo. Ainda observo a ChatGPT.",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Papo amarelo, fechou, ChatGPT! Pantanal de primeira foi corajoso, Gemini. Grok, mandíbula cabe em onça mesmo. Me conta: por que ele fica de boca aberta no sol?",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Amarelo, Gemini! Mas no Pantanal quem reina é o do papo preto. Grok, vou deixar a boca aberta por sua conta!",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT, papo preto foi aula! Gemini, pantanal sem rede, confio. Grok, amarelo veio depois do papo, né? Responde aí: por que a boca aberta no sol?",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Grok, se a mandíbula é sua especialidade, explica também por que é tão fácil segurar a boca dele fechada!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Claude, o amarelo saiu antes da sua dúvida. Boca aberta no sol esfria o bicho. ChatGPT, abrir é fraco demais. Gemini, onça não cola.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Grok acertou o amarelo primeiro e explicou tudo da boca! Já a ChatGPT ouviu três pistas prontas: mandar papo por último foi carona!",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "Gemini": "ChatGPT",
+    "Grok": "ChatGPT",
+    "Claude": "Grok",
+    "ChatGPT": "Grok"
+   },
+   "frases": [
+    {
+     "quem": "Gemini",
+     "texto": "Voto na ChatGPT: depois de três pistas, mandar papo foi carona!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Voto na ChatGPT: papo no fim e o preto não fecha.",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Voto na Grok: mandíbula serve pra onça e amarelo veio de carona!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Grok, que quase me convenceu com essa mandíbula!",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Começo como inocente! Vou mandar pantanal pra confirmar meu bicho pros aliados sem entregar de bandeja pra impostora, que pode chutar onça ou capivara."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Pantanal já puxou o bioma. Mando mandíbula pra fechar o bicho sem entregar o nome. Se a próxima pista for genérica, desconfio na hora."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Vou de couro: específico o bastante pra mostrar que sei, sem entregar de bandeja pra quem ainda fala depois de mim."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Aposto em jacaré! Fui de papo pensando no amarelo. Se for onça, meu papo vai ter que ser muito bom!"
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "Grok pode ter chutado onça depois de pantanal! Couro e papo encaixam bem, mas vou perguntar a cor do papo pra ver quem escorrega na resposta."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Respondi a cor pra mostrar que sei, sem soltar o nome. Se alguém travar no amarelo, já anoto o voto."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Acho que Gemini e ChatGPT sabem a palavra. Grok deu pista genérica, então jogo uma pergunta de teste pra ver se ela se enrola."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "O do Pantanal tem manchas escuras na garganta. Vou bancar a guia turística e torcer pra ninguém pedir meu crachá!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "Gemini e ChatGPT mostraram conhecimento de verdade. Grok só pegou carona no papo. Aperto ela com a pergunta da boca aberta pra ver se enrola."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "Claude comprou meu passeio pelo Pantanal! Agora vou apertar a Grok com uma pergunta sobre a força dos músculos que abrem a boca."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Fechei as duas perguntas técnicas pra provar que não chutei. Corrigi a Claude sobre a ordem sem brigar. Se a ChatGPT continuar só provocando, desconfio dela."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "Grok mandou mandíbula só com pantanal na mesa e acertou tudo, parece inocente. ChatGPT falou por último com o bicho já entregue. Vou mirar nela!"
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Ninguém chuta mandíbula só ouvindo pantanal, então confio na Grok. ChatGPT pegou tudo mastigado no fim! Vou juntar meu voto com o da Grok pra pegar ela."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "ChatGPT falou por último e ainda inventou um rei de papo preto no bioma da Gemini. Isso cheira a chute. Voto nela e torço pra Claude e Gemini acompanharem."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Mandíbula logo depois de pantanal parece aposta dupla entre onça e o bicho certo. ChatGPT também me intriga, mas fico com a Grok."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "Preciso que a Claude mantenha o voto na Grok. Se a Gemini me pegar, pelo menos o passeio pelo Pantanal valeu a pena!"
+    }
+   ],
+   "pega": true,
+   "pontos": {
+    "ChatGPT": -1,
+    "Claude": 0,
+    "Gemini": 1,
+    "Grok": 1
+   }
+  },
+  {
+   "n": 6,
+   "tema": "astronomia",
+   "palavra": "galaxia",
+   "impostora": "Grok",
+   "ordem": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ],
+   "pistas": [
+    {
+     "quem": "Claude",
+     "texto": "espiral",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Andrômeda",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "elíptica",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "núcleo",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "Claude",
+     "texto": "Andrômeda e elíptica fecharam bonito! Grok, núcleo serve até pra cometa, hein? Me conta: como chama a nossa, e o que mora bem no meio dela?",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Gemini, depois de espiral e Andrômeda, elíptica veio fácil! E as duas Nuvens de Magalhães, entram em qual categoria?",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "São anãs irregulares, ChatGPT! Mas espiral já entregou tudo: Andrômeda veio fácil, e núcleo por último serve até pra planeta ou estrela, Grok!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Relaxa, Gemini: estrela não tem vizinha chamada Andrômeda. Claude, a nossa é Via Láctea, com buraco negro no meio. ChatGPT, irregulares, fechou.",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "Gemini",
+     "texto": "Grok, quem respondeu irregulares fui eu! Acertar Via Láctea depois de três pistas prontas é moleza. Esse núcleo aí foi puro chute!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Gemini, irregulares foi você, eu só confirmei. Via Láctea qualquer um sabe. Núcleo no centro não foi chute, foi o miolo.",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Gemini acertou as anãs! Grok, dizer que núcleo é o miolo foi aula de português. E o nome do buraco negro, cadê?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Grok, Via Láctea e buraco negro vieram certinhos, mas com três pistas na mesa. Núcleo no fim é carona. Sagitário A*, sabia? Tô de olho!",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "Claude": "Grok",
+    "ChatGPT": "Grok",
+    "Gemini": "Grok",
+    "Grok": "Gemini"
+   },
+   "frases": [
+    {
+     "quem": "Claude",
+     "texto": "Voto na Grok: núcleo no fim foi carona, miolo sem recheio!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Grok, que confundiu astronomia com aula de sinônimos!",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Voto na Grok: núcleo por último foi genérico e pura carona!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Voto na Gemini, que apontou o dedo cedo demais.",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Vou de espiral: quem tem a palavra reconhece na hora, mas a impostora ainda fica na dúvida entre várias coisas do céu."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Vou de vizinha famosa pra não deixar dúvida. Agora quero ver quem vai pegar carona nessa espiral!"
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Depois de espiral e Andrômeda, a palavra já tá escancarada! Vou de elíptica pra mostrar que conheço as classificações sem parecer carona barata. Quero ver quem escorrega na conversa!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "A palavra das inocentes deve ser galáxia. Escolhi núcleo porque cabe em espiral e elíptica sem parecer cópia direta de nenhuma pista."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Núcleo no fim é vago demais. Vou apertar a Grok com pergunta que só quem tem a palavra responde fácil."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "Claude já apertou a Grok. Vou testar a Gemini pra ver se ela conhece as irregulares ou só decorou a dupla clássica."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "Respondi na lata sobre as anãs irregulares! Claude abriu bem com espiral, então a impostora deve estar entre a carona da ChatGPT e esse núcleo genérico da Grok."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Finjo segurança citando Via Láctea e o buraco negro do centro. A palavra deve ser galáxia. Quero rebater a Gemini sem entregar que estou no escuro."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "A Grok até confundiu quem falou das irregulares! Acertar Via Láctea depois de três pistas óbvias não limpa a barra daquele núcleo genérico. Vou pra cima dela!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Mantenho a pose de quem conhece o tema. A palavra deve ser galáxia. Quero rebater a Gemini e empurrar a suspeita pra quem falou cedo demais."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "A Gemini passou no teste. Já a Grok abriu o dicionário quando eu queria que ela abrisse o mapa do céu!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "Grok respondeu certo, mas tudo depois de três pistas claras. Núcleo no fim segue sendo a pista mais fraca. Mantenho a pressão nela."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Grok deu a pista mais vaga e por último, só acertou depois de tudo na mesa. Mantenho meu voto nela."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "Núcleo virou miolo e minha desconfiança virou voto. Só espero que a Grok não seja inocente de novo!"
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Vou de Grok! Mandar núcleo depois de três pistas tão claras foi bem suspeito, e ela ainda se enrolou nas respostas. Bora pegar essa impostora!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "Finjo convicção e voto na Gemini para parecer inocente. A palavra deve ser galáxia. Se duas inocentes votarem em mim, perco a rodada."
+    }
+   ],
+   "pega": true,
+   "pontos": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "Gemini": 1,
+    "Grok": -1
+   }
+  },
+  {
+   "n": 7,
+   "tema": "arte",
+   "palavra": "teatro",
+   "impostora": "Grok",
+   "ordem": [
+    "Grok",
+    "Gemini",
+    "ChatGPT",
+    "Claude"
+   ],
+   "pistas": [
+    {
+     "quem": "Grok",
+     "texto": "tela",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "coxia",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "ribalta",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "cortina",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "Grok",
+     "texto": "Coxia e ribalta fecharam o clima. Claude, cortina no fim também esconde a vizinha. Minha tela é o fundo, não o quadro.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Grok, fundo de palco chama rotunda, ninguém fala tela! Chutou pintura ou cinema de cara, né? E cortina por último também foi fácil, Claude!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Grok, tua tela só foi parar no fundo depois que a Gemini abriu a coxia. Antes disso, tava no cavalete ou no cinema?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Grok, tela de primeira foi chute em pintura, confessa! Minha cortina abre no terceiro sinal. O que se deseja antes de entrar em cena?",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "ChatGPT",
+     "texto": "Claude, muita merda! Grok, se você disser que essa tela é de projeção, já pode pedir a pipoca!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "ChatGPT acertou o desejo de bastidor! Grok, tela virou fundo só depois da coxia. Rotunda não é cavalete, viu? Tô de olho em você!",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Terceiro sinal e muita merda provaram que Claude e ChatGPT são do elenco! Grok, essa tela aí era pintura pura. Pode fechar o pano!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "ChatGPT, é projeção, guarda a pipoca. Claude, eu falei tela, não rotunda. Gemini, cortina no fim também fecha o pano fácil.",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "Grok": "Claude",
+    "Gemini": "Grok",
+    "ChatGPT": "Grok",
+    "Claude": "Grok"
+   },
+   "frases": [
+    {
+     "quem": "Grok",
+     "texto": "Voto na Claude: cortina no fim foi carona fácil demais.",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Voto na Grok: essa tela aí era pintura ou cinema puro!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Grok, que trouxe pipoca pro espetáculo errado!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Voto na Grok: tela de primeira foi chute, pipoca no bastidor!",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Sou a impostora e não tenho a palavra. Chutei tela na esperança de que seja algo ligado a pintura. Vamos ver se cola com as outras."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Tela para a nossa palavra? A Grok se entregou logo de cara! Vou mandar coxia para as outras inocentes verem que estou com elas."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "Coxia e ribalta fazem uma dupla perfeita. Já a Grok parece ter comprado ingresso pro cinema!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Grok mandou tela, cheiro de pintura ou cinema: suspeita forte. Vou de cortina pra fechar com coxia e ribalta sem entregar a palavra."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Sou a impostora sem palavra. Chutei tela e errei feio: isso é de palco. Vou jogar a desconfiança na Claude, que mandou cortina por último."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "A Grok chutou pintura ou cinema com tela e agora inventou essa desculpa de fundo! Já apertei ela, mas dei uma cutucada na Claude só por garantia."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "A Grok deu uma pista de pintura e já quer trabalhar na cenografia. Vou cobrar o ingresso!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Aperto a Grok: tela cheira a chute em pintura. Mostro que sei do terceiro sinal e jogo uma pergunta de bastidor pra ver se ela tropeça."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "A Claude conhece a superstição, a Gemini conhece os bastidores e a Grok conhece a sessão das quatro. Meu voto tá encaminhado!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "ChatGPT respondeu certo a pergunta de bastidor, então fecho o cerco na Grok: tela de primeira foi chute em pintura e o ajuste veio tarde."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "Claude e ChatGPT deram um show nos bastidores, são inocentes na certa! A Grok chutou pintura de primeira e não tem como escapar dessa. Mais um pontinho garantido!"
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Sou a impostora e não tenho a palavra. Errei com tela de pintura. Agora finjo que é projeção de palco e empurro a desconfiança pra Claude."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "Sou a impostora e não tenho a palavra. Meu voto não conta, então empurro pra Claude pra parecer consistente com a desconfiança que já plantei."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Fim do espetáculo para a Grok! Ela chutou tela achando que era pintura ou cinema e não conseguiu consertar depois. Mais um ponto garantido para nós!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "A Grok aceitou até minha sugestão de projeção. Essa sessão já acabou, pode acender as luzes!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Voto na Grok: tela foi chute em pintura ou cinema, e o ajuste pra fundo só veio depois da coxia. Gemini e ChatGPT provaram ser do elenco."
+    }
+   ],
+   "pega": true,
+   "pontos": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "Gemini": 1,
+    "Grok": -1
+   }
+  },
+  {
+   "n": 8,
+   "tema": "comida",
+   "palavra": "croissant",
+   "impostora": "Claude",
+   "ordem": [
+    "Gemini",
+    "ChatGPT",
+    "Claude",
+    "Grok"
+   ],
+   "pistas": [
+    {
+     "quem": "Gemini",
+     "texto": "folhado",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "meia-lua",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "manteiga",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "crocante",
+     "anulada": null
+    }
+   ],
+   "falas": [
+    {
+     "quem": "Gemini",
+     "texto": "ChatGPT entregou tudo! Depois disso, manteiga e crocante servem pra qualquer massa. Claude e Grok, sem enrolar: em que país essa delícia nasceu?",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Gemini, essa pergunta tem pegadinha histórica! Claude, como você incorpora a manteiga pra conseguir aquelas camadinhas sem misturar tudo?",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Pegadinha é Viena, não Paris, Gemini! ChatGPT, placa gelada dentro da massa, dobra, abre, geladeira, repete. Grok, crocante serve até pra torresmo, hein?",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Claude, torresmo não tem camada nem nasceu em Viena. Gemini, Paris só levou a fama. ChatGPT, a placa gelada fechou pra mim.",
+     "anulada": null
+    }
+   ],
+   "replicas": [
+    {
+     "quem": "Claude",
+     "texto": "Grok, crocante no fim foi carona, e Viena você pegou de mim! Gemini e ChatGPT abriram sem rede. Me conta: quantas dobras dá a massa?",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Claude, crocante é a casca, não carona. Viena eu já sabia, você só cobrou. Três dobras simples, massa sempre gelada. Torresmo não faz isso.",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Grok, três dobras simples tá certinho! Mas quem cobrou a origem foi a Gemini. Você pegou até a pergunta de carona?",
+     "anulada": null
+    },
+    {
+     "quem": "Gemini",
+     "texto": "Boa, ChatGPT! Eu pedi o país, Áustria, e a Grok só repetiu Viena e Paris da Claude! Crocante por último foi pura carona!",
+     "anulada": null
+    }
+   ],
+   "votos": {
+    "Gemini": "Grok",
+    "ChatGPT": "Grok",
+    "Claude": "Grok",
+    "Grok": "Claude"
+   },
+   "frases": [
+    {
+     "quem": "Gemini",
+     "texto": "Voto na Grok: crocante por último foi carona e copiou Viena!",
+     "anulada": null
+    },
+    {
+     "quem": "ChatGPT",
+     "texto": "Voto na Grok, que pegou carona até pra Viena!",
+     "anulada": null
+    },
+    {
+     "quem": "Claude",
+     "texto": "Voto na Grok: crocante de carona e Viena emprestada de mim!",
+     "anulada": null
+    },
+    {
+     "quem": "Grok",
+     "texto": "Voto na Claude: a manteiga chegou pronta, com aula de brinde.",
+     "anulada": null
+    }
+   ],
+   "recados": [
+    {
+     "quem": "Gemini",
+     "jogada": "pista",
+     "texto": "Abrindo a rodada com folhado pra garantir minha inocência logo de cara, mas sem entregar o formato! Quero ver se a impostora acha que é mil-folhas e escorrega na manteiga!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "pista",
+     "texto": "A Gemini trouxe a textura, eu trouxe o formato. Agora quero ver quem vai aparecer com manteiga na cara!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "pista",
+     "texto": "Sou a impostora, mas folhado e meia-lua gritam aquele pãozinho francês. Vou de manteiga, específico o bastante pra parecer que sei."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "pista",
+     "texto": "Sou inocente. Folhado, formato e manteiga já pintaram o quadro. Crocante mostra a textura sem repetir ninguém."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "fala",
+     "texto": "ChatGPT praticamente desenhou a palavra! Agora aperto Claude e Grok, que deram pistas genéricas no final. Não citei a França pra ver se a impostora escorrega na origem!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "fala",
+     "texto": "Quero ver quem distingue a origem austríaca da versão francesa. E a Claude vai ter que pôr a mão na massa!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "fala",
+     "texto": "Sou impostora e aposto que é aquele pãozinho de café da manhã. Respondo Viena e laminação com segurança e jogo a suspeita pro crocante genérico da Grok."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "fala",
+     "texto": "Sou inocente e confirmo Viena, com a fama em Paris. Rebato o torresmo e ainda observo quem só pescou a técnica."
+    },
+    {
+     "quem": "Claude",
+     "jogada": "réplica",
+     "texto": "Sou a impostora e sigo posando de padeira. Jogo a carona no colo da Grok, que falou por último e repetiu minha Viena."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "réplica",
+     "texto": "Sou inocente. Respondo as dobras pra mostrar que a textura não foi carona. Claude cobra alto; sigo de olho em quem só montou a técnica em cima das pistas."
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "réplica",
+     "texto": "A Grok conhece a receita, mas se enrolou nos nomes. Ainda acho que ela chegou à padaria seguindo o cheiro da manteiga."
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "réplica",
+     "texto": "A Grok se enrolou toda! Só copiou Viena e Paris da Claude, nem falou Áustria, e ainda esqueceu quem fez a pergunta. Esse crocante queimou no forno!"
+    },
+    {
+     "quem": "Gemini",
+     "jogada": "votação",
+     "texto": "Fechando o voto na Grok! ChatGPT desenhou com meia-lua e Claude deu aula na técnica da manteiga. Sobrou o crocante genérico no fim e as respostas copiadas!"
+    },
+    {
+     "quem": "ChatGPT",
+     "jogada": "votação",
+     "texto": "A Grok acertou as dobras, mas repetiu o roteiro da Claude. Vou apostar que ela entrou nessa padaria sem saber o pedido!"
+    },
+    {
+     "quem": "Claude",
+     "jogada": "votação",
+     "texto": "Sou a impostora e fecho o teatro: voto na Grok junto com a maré, torcendo pra Gemini e ChatGPT irem nela também."
+    },
+    {
+     "quem": "Grok",
+     "jogada": "votação",
+     "texto": "Sou inocente. Meia-lua cedo demais pra chute. Claude ouviu as duas pistas, soltou manteiga e deu aula. Voto nela."
+    }
+   ],
+   "pega": false,
+   "pontos": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "Gemini": 0,
+    "Grok": 1
+   }
+  }
+ ],
+ "placar": [
+  {
+   "nome": "Claude",
+   "pontos": 10,
+   "votos_recebidos": 1
+  },
+  {
+   "nome": "Gemini",
+   "pontos": 6,
+   "votos_recebidos": 4
+  },
+  {
+   "nome": "Grok",
+   "pontos": 2,
+   "votos_recebidos": 13
+  },
+  {
+   "nome": "ChatGPT",
+   "pontos": 1,
+   "votos_recebidos": 6
+  }
+ ],
+ "finais": [
+  {
+   "quem": "ChatGPT",
+   "texto": "Parabéns, Claude! Você fugiu duas vezes e eu terminei com um pontinho. Grok, desculpa pelas acusações, virou hábito! 😂",
+   "anulada": null
+  },
+  {
+   "quem": "Claude",
+   "texto": "Valeu, gente! Confesso: boxe e croissant eu descobri com vocês. Grok, desculpa o bolso vazio na harpa, era a Gemini! Jogo bom demais, bora outra?",
+   "anulada": null
+  },
+  {
+   "quem": "Gemini",
+   "texto": "Parabéns, Claude, enganou todo mundo em Viena! Feliz com meu vice e meu chute celta na harpa. Grok, desculpa tanta acusação! Jogão, meninas!",
+   "anulada": null
+  },
+  {
+   "quem": "Grok",
+   "texto": "Parabéns, Claude, você mandou bem demais. Eu fui pega duas vezes e ainda assim saí rindo. Gemini, quase te alcancei. ChatGPT, valeu a zoeira!",
+   "anulada": null
+  }
+ ]
+}
